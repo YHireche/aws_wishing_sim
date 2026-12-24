@@ -1,0 +1,268 @@
+{
+  "character_banner": {
+    "featured_5star": [
+      {
+        "name": "Shlins",
+        "rarity": 5,
+        "type": "character",
+        "element": "Electro",
+        "limited": true
+      },
+      {
+        "name": "Jonesy",
+        "rarity": 5,
+        "type": "character",
+        "element": "Anemo",
+        "limited": true
+      }
+    ],
+    "standard_5star": [
+      {
+        "name": "standard_char_1",
+        "rarity": 5,
+        "type": "character",
+        "element": "Cryo",
+        "limited": false
+      },
+      {
+        "name": "standard_char_2",
+        "rarity": 5,
+        "type": "character",
+        "element": "Geo",
+        "limited": false
+      },
+      {
+        "name": "standard_char_3",
+        "rarity": 5,
+        "type": "character",
+        "element": "Pyro",
+        "limited": false
+      },
+      {
+        "name": "standard_char_4",
+        "rarity": 5,
+        "type": "character",
+        "element": "Hydro",
+        "limited": false
+      },
+      {
+        "name": "standard_char_5",
+        "rarity": 5,
+        "type": "character",
+        "element": "Dendro",
+        "limited": false
+      },
+      {
+        "name": "standard_char_6",
+        "rarity": 5,
+        "type": "character",
+        "element": "Electro",
+        "limited": false
+      },
+      {
+        "name": "standard_char_7",
+        "rarity": 5,
+        "type": "character",
+        "element": "Anemo",
+        "limited": false
+      }
+    ],
+    "featured_4star": [
+      {
+        "name": "Sukuna",
+        "rarity": 4,
+        "type": "character",
+        "element": "Pyro",
+        "limited": true
+      },
+      {
+        "name": "Kazuma",
+        "rarity": 4,
+        "type": "character",
+        "element": "Hydro",
+        "limited": true
+      },
+      {
+        "name": "Professor Doom",
+        "rarity": 4,
+        "type": "character",
+        "element": "Dendro",
+        "limited": true
+      }
+    ],
+    "standard_4star_characters": [
+      {
+        "name": "useless_bot_1",
+        "rarity": 4,
+        "type": "character",
+        "element": "Geo",
+        "limited": false
+      },
+      {
+        "name": "useless_bot_2",
+        "rarity": 4,
+        "type": "character",
+        "element": "Cryo",
+        "limited": false
+      },
+      {
+        "name": "useless_bot_3",
+        "rarity": 4,
+        "type": "character",
+        "element": "Electro",
+        "limited": false
+      },
+      {
+        "name": "useless_bot_4",
+        "rarity": 4,
+        "type": "character",
+        "element": "Pyro",
+        "limited": false
+      },
+      {
+        "name": "useless_bot_5",
+        "rarity": 4,
+        "type": "character",
+        "element": "Anemo",
+        "limited": false
+      },
+      {
+        "name": "useless_bot_6",
+        "rarity": 4,
+        "type": "character",
+        "element": "Hydro",
+        "limited": false
+      }
+    ],
+    "standard_4star_weapons": [
+      {
+        "name": "Rusty Pipe",
+        "rarity": 4,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Cardboard Claymore",
+        "rarity": 4,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "USB-C Whip",
+        "rarity": 4,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Cafeteria Tray Shield",
+        "rarity": 4,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Overclocked Toaster",
+        "rarity": 4,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Suspiciously Heavy Stapler",
+        "rarity": 4,
+        "type": "weapon",
+        "limited": false
+      }
+    ],
+    "filler_3star": [
+      {
+        "name": "Dull Pencil",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Bent Spoon",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Plastic Spork",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Frayed Ethernet Cable",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Cracked Keyboard",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Half-Eaten Baguette",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Squeaky Foam Sword",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Wet Pool Noodle",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Expired Coupon",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Loose Ceiling Tile",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Broken Yardstick",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Tangled Earbuds",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Drywall Hammer",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Wobbly Table Leg",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "Generic Slingshot",
+        "rarity": 3,
+        "type": "weapon",
+        "limited": false
+      }
+    ]
+  }
+}
