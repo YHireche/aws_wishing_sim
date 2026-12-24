@@ -171,7 +171,9 @@
         "type": "weapon",
         "limited": false
       }
-    ],
+    ]
+  },
+  "3star_stuff": {
     "filler_3star": [
       {
         "name": "Dull Pencil",
@@ -294,6 +296,34 @@
         "rarity": 5,
         "type": "weapon",
         "limited": false
+      }
+    ],
+    "featured_4star": [
+      {
+        "name": "Harbringer of Dusk",
+        "rarity": 4,
+        "type": "weapon",
+        "weapon_type": "Sword",
+        "limited": true
+      },
+      {
+        "name": "Embrace of the Raging Sun",
+        "rarity": 4,
+        "type": "weapon",
+        "weapon_type": "Claymore",
+        "limited": true
+      },{
+        "name": "Noctis Fractor",
+        "rarity": 4,
+        "type": "weapon",
+        "weapon_type": "Catalyst",
+        "limited": true
+      },{
+        "name": "Calor del Sol",
+        "rarity": 4,
+        "type": "weapon",
+        "weapon_type": "Polearm",
+        "limited": true
       }
     ]
   }
