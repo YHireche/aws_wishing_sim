@@ -264,5 +264,37 @@
         "limited": false
       }
     ]
+  },
+  "weapon_banner": {
+    "featured_5star": [
+      {
+        "name": "Bloodsoaked Ruins",
+        "rarity": 5,
+        "type": "weapon",
+        "weapon_type": "Polearm",
+        "limited": true
+      },
+      {
+        "name": "Golden Scar",
+        "rarity": 5,
+        "type": "weapon",
+        "weapon_type": "Bow",
+        "limited": true
+      }
+    ],
+    "standard_5star": [
+      {
+        "name": "standard_weapon_1",
+        "rarity": 5,
+        "type": "weapon",
+        "limited": false
+      },
+      {
+        "name": "standard_weapon_2",
+        "rarity": 5,
+        "type": "weapon",
+        "limited": false
+      }
+    ]
   }
 }
